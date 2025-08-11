@@ -4,7 +4,7 @@ import React from "react";
 const NavBar = () => {
   return (
     <div className="flex justify-end items-center space-x-4 text-gray-500">
-      <p className="hidden md:inline cursor-pointer">bEcome a host</p>
+      <p className="hidden md:inline cursor-pointer">become a host</p>
 
       <Globe className="w-8 h-8 cursor-pointer" />
 

@@ -13,8 +13,8 @@
   --breakpoint-sm: 576px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 992px;
-  --breakpoint-xl: 120px;
-  --breakpoint-2xl: 1400px
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
 }
 /* 
 @media (prefers-color-scheme: dark) {

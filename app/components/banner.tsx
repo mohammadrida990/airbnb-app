@@ -13,11 +13,11 @@ const Banner = () => {
 
       <div className="top-1/2 absolute w-full text-center">
         <p className="text-white text-sm sm:text-lg">
-          not sure where to go ? perfect...
+          Not sure where to go ? perfect...
         </p>
 
         <button className="bg-white shadow-md hover:shadow-xl px-10 py-4 rounded-full font-bold text-purple-500 active:scale-90 transition duration-150 cursor-pointer">
-          iam flexible
+          Iam flexible
         </button>
       </div>
     </div>

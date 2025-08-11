@@ -8,7 +8,12 @@ const ExploreCard = ({ distance, img, location }: ExploreItemProps) => {
   return (
     <div className="flex items-center space-x-4 hover:bg-gray-100 m-2 mt-5 hover:scale-105 transition duration-200 ease-out cursor-pointer transform">
       <div className="relative w-16 h-16">
-        <SafeImage src={img} alt="ExploreCard-Img" fill />{" "}
+        <SafeImage
+          src={img}
+          alt="ExploreCard-Img"
+          fill
+          className="rounded-2xl"
+        />
       </div>
 
       <div>
